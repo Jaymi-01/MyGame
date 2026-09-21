@@ -6,6 +6,8 @@ Launch entry point.
 
 from src.game import Game
 
+import utils.transport
+import utils.session
 def main():
     game = Game()
     game.run()
